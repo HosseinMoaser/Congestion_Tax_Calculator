@@ -3,7 +3,9 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.14.36518.9 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CongestionTaxCalculator.Domain", "CongestionTaxCalculator.Domain\CongestionTaxCalculator.Domain.csproj", "{9415B7D6-5E9B-43CD-B241-41CFD4302C18}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CongestionTaxCalculator.Core", "CongestionTaxCalculator.Core\CongestionTaxCalculator.Core.csproj", "{87276F0D-DA79-4CA4-B388-E3C8558E1D18}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CongestionTaxCalculator.Tests", "CongestionTaxCalculator.Tests\CongestionTaxCalculator.Tests.csproj", "{D540F289-EB39-4754-B9A5-D6DD72913093}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -11,10 +13,14 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{9415B7D6-5E9B-43CD-B241-41CFD4302C18}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{9415B7D6-5E9B-43CD-B241-41CFD4302C18}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{9415B7D6-5E9B-43CD-B241-41CFD4302C18}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{9415B7D6-5E9B-43CD-B241-41CFD4302C18}.Release|Any CPU.Build.0 = Release|Any CPU
+		{87276F0D-DA79-4CA4-B388-E3C8558E1D18}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{87276F0D-DA79-4CA4-B388-E3C8558E1D18}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{87276F0D-DA79-4CA4-B388-E3C8558E1D18}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{87276F0D-DA79-4CA4-B388-E3C8558E1D18}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D540F289-EB39-4754-B9A5-D6DD72913093}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D540F289-EB39-4754-B9A5-D6DD72913093}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D540F289-EB39-4754-B9A5-D6DD72913093}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D540F289-EB39-4754-B9A5-D6DD72913093}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
