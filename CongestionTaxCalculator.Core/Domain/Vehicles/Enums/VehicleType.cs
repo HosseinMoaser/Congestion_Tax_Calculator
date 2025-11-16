@@ -2,11 +2,11 @@
 
 public enum VehicleType
 {
-    Car,
-    Motorbike,
-    Bus,
-    Emergency,
-    Diplomat,
-    Foreign,
-    Military
+    Car = 0,
+    Motorbike = 1,
+    Bus = 2,
+    Emergency = 3,
+    Diplomat = 4,
+    Foreign = 5,
+    Military = 6
 }

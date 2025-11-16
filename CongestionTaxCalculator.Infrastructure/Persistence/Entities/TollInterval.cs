@@ -1,6 +1,8 @@
-﻿namespace CongestionTaxCalculator.Infrastructure.Persistence.Entities;
+﻿using CongestionTaxCalculator.Infrastructure.Persistence.Entities.Common;
 
-public class TollInterval
+namespace CongestionTaxCalculator.Infrastructure.Persistence.Entities;
+
+public class TollInterval : BaseEntity
 {
     public int CityId { get; set; }
     public City City { get; set; } = null!;

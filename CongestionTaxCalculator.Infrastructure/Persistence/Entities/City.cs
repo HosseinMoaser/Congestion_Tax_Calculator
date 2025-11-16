@@ -1,8 +1,9 @@
-﻿namespace CongestionTaxCalculator.Infrastructure.Persistence.Entities;
+﻿using CongestionTaxCalculator.Infrastructure.Persistence.Entities.Common;
 
-public class City
+namespace CongestionTaxCalculator.Infrastructure.Persistence.Entities;
+
+public class City : BaseEntity
 {
-    public int Id { get; set; }
     public string Name { get; set; } = null!;
     public int DailyCap { get; set; }
     public int SingleChargeWindowMinutes { get; set; }
